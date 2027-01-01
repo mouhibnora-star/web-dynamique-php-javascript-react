@@ -1,1 +1,12 @@
-
+{
+  "name": "Environnement PHP",
+  "image": "mcr.microsoft.com/devcontainers/php:1-8.3-bookworm",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Serveur PHP",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "php -v"
+}

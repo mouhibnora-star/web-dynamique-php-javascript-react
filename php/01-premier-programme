@@ -1,1 +1,4 @@
-
+<?php
+echo "Bienvenue dans le cours PHP !<br>";
+echo "Nous allons apprendre à programmer.";
+?>
